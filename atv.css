@@ -1,0 +1,206 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+
+
+*{
+    margin: 0;
+    font-family: 'Roboto Mono';
+    /*border: 1px solid red;*/
+}
+
+body{
+    height: 20vh;
+    width: 100%;
+    display: flex;  
+    flex-direction: column;
+}
+
+a{
+    display: flex;
+    color: white;
+    text-decoration: none;
+}
+
+section{
+    background-color: rgb(255, 224, 49);;
+    width: 100vh;
+    height:100vh;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.parte-sup{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    background-color: rgb(255, 200, 0);
+}
+
+
+.parte-sup-ti{
+    display: flex;
+    flex-direction: row;
+    width: 40%;
+}
+.parte-sup-titulo{
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+.parte-sup-img{
+    width: 50px;
+    height: 50px;
+    margin-left: 1%;
+}
+
+.parte-sup-links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 35%;
+}
+
+.parte-sup-img-pesquisa{
+    width: 120px;
+    height: 120px;
+    padding-right: 1%;
+}
+
+.descricao{
+    width: 100%;
+    height: 90vh;
+    background-color: rgb(255, 224, 49);
+    display: flex;
+}
+
+.desc-conteudo{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    margin-left: 2%;
+    text-align: center;
+    color: black;
+    align-items: center;
+    margin-top: 15%;
+}
+
+.desc-links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 5%;
+    width: 50%;
+    height: 5vh;
+}
+
+.desc-img{
+    margin-top: 10%;
+}
+
+.desc-botao-um{
+    background-color: rgb(102, 102, 255);
+    margin-right: 5%;
+    border-radius: 12px;
+    width: 145px;
+    justify-content: center;
+    align-items: center;
+}
+
+.desc-botao-dois{
+    border-color: white;
+    border-style: solid;
+    border-radius: 12px;
+    width: 150px;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec2{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+}
+
+.text-sec2{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    margin-left: 2%;
+    color: black;
+    margin-top: 15%;
+    text-align: left;
+}
+
+.text-sec2-btn{
+    background-color: rgb(255, 224, 49);
+    margin-right: 5%;
+    border-radius: 10px;
+    width: 200px;
+    height: 5vh;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+
+.video-gato{
+    width: 430px;
+    height: 430px;
+    margin-top: 30%;
+    padding-left: 12%;
+    border-radius: 3%;
+}
+
+.sec3{
+    width: 100%;
+    height: 150vh;
+    background-color: rgb(255, 224, 49);
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    padding-bottom: 10%;
+    align-self: center;
+}
+
+.sec3-texto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 3%;
+}
+
+.sec3-imgs{
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-top: 1.5%;
+}
+
+.video-gato1{
+    width: 200px;
+    height: 170px;
+}
+
+.video-gato2{
+    width: 200px;
+    height: 170px;
+}
+
+.video-gato3{
+    width: 200px;
+    height: 170px;
+}
