@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    /*border: 1px solid red;*/
+}
+
+body{
+    background-color: lightgrey;
+}
+
+.principal{
+    width: 100%;
+    height: 100vh;   
+}
+
+
+
+.formulario{
+    margin: 2% auto;
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 70vh;
+    border: 1px solid black;
+    border-radius: 2%;
+    padding: 4%;
+    gap: 3%;
+    background-color: white;
+    justify-content: center;
+}
+
+.barra-nome{
+    display: flex;
+    flex-direction: column;
+}
+input[type='text']{
+    height: 5vh;
+    outline: 0;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #333;
+}
+
+.btn-enviar{
+    width: 20%;
+    align-self: center;
+    padding: 1%;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid white;
+    background-color: rgb(49, 49, 251);
+    font-weight: bolder;
+    color: white;
+
+}
+
+@media screen and (max-width: 415px){
+    .formulario{
+        width: 90%;
+        height: 90vh;
+        margin-top: 5%;
+        gap: 5%;
+    }
+    .form-grupo-cpf-data{
+        flex-direction: column;
+        height: 20vh;
+        gap: 10%;
+    }
+    .cpf, .data_nascimento{
+        width: 99%;
+    }
+    .data_nascimento{
+        margin-top: 10%;
+        height: 5vh;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    p{
+        font-size: 14pt;
+    }
+    .btn-enviar{
+        width: 50%;
+        padding: 3%;
+        font-size: 15pt;
+        font-weight: 500;
+    }
+}
+
+select{
+    width: 47%;
+    height: 3vh;
+}
+
+.genero1{
+    display: flex;
+    flex-direction: row;
+    margin-top: 1%;
+}
+
+.genero2{
+    display: flex;
+    flex-direction: row;
+    margin-top: 1%;
+}
+
+.texto-gen{
+    font-weight: 900;
+}
+
+.texto-nome{
+    font-weight: 900;
+}
+
+.texto-int{
+    font-weight: 900;
+}
+
+.interesse1{
+    display: flex;
+    flex-direction: row;
+    margin-top: 1%;
+    
+}
+.interesse2{
+    display: flex;
+    flex-direction: row;
+    margin-top: 1%;
+}
+
+.pais-tit{
+    font-weight: 900;
+    margin-bottom: -1%;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+}
+
+.titulo-form{
+    display: flex;
+    justify-content: center;
+}

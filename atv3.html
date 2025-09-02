@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tags de Formulário</title>
+</head>
+<body>
+    <section class="principal">
+        <form action="#" class="formulario">
+            <div class="titulo-form">
+                <h1>Formulário</h1>
+            </div>
+            <div class="barra-nome">
+                <label for="nome" class="texto-nome">Nome</label>
+                <input type="text" placeholder="" name="nome">
+            </div>
+            <div class="genero">
+                <label for="genro" class="texto-gen">Gênero</label>
+                <div class="genero1">
+                    <input type="checkbox" name="fem">
+                    <p>Feminino</p>
+                </div>
+                <div class="genero2">
+                    <input type="checkbox" name="masc">
+                    <p>Masculino</p>
+                </div>
+            </div>
+            <div class="interesses">
+                <label for="inter" class="texto-int">Interesses</label>
+                <div class="interesse1">
+                    <input type="checkbox" name="esportes">
+                    <p>Esportes</p>
+                    <input type="checkbox" name="musga">
+                    <p>Música</p>
+                </div>
+                <div class="interesse2">
+                    <input type="checkbox" name="viagem">
+                    <p>Viagem</p>
+                </div>
+            </div>
+            <div class="pais-tit">
+                <p>País</p>
+            </div>
+            <select name="selecao" id="selecao">
+                <option value="" selected disabled>Brasil</option>
+                <option value="Administrador">Franca</option>
+                <option value="Funcionário">Equador</option>
+            </select>
+            </div>
+            <input type="submit" value="Enviar" class="btn-enviar">
+        </form>
+    </section>
+</body>
+</html>
